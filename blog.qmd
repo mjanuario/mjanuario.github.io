@@ -1,5 +1,5 @@
 ---
-title: "Fine whining (Matheus' blog)"
+title: "Teraflopping (Matheus' blog)"
 ---
 
 ["The Biodiversity Puzzle"](http://mjanuario.github.io/blogposts/thepuzzle.html)
