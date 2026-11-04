@@ -6,3 +6,5 @@ title: "Teraflopping (Matheus' blog)"
 
 ["Everything, everywhere, all at once"](http://mjanuario.github.io/blogposts/eeaao.html)
 
+["My first time at a teaching meeting"](http://mjanuario.github.io/blogposts/NABT26.html)
+

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mjanuario.github.io/blog.html</loc>
-    <lastmod>2026-10-14T01:07:15.923Z</lastmod>
+    <lastmod>2026-11-04T16:50:36.420Z</lastmod>
   </url>
   <url>
     <loc>https://mjanuario.github.io/publications.html</loc>
@@ -39,5 +39,9 @@
   <url>
     <loc>https://mjanuario.github.io/cv.html</loc>
     <lastmod>2026-08-29T20:05:42.109Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mjanuario.github.io/blogposts/NABT26.html</loc>
+    <lastmod>2026-11-04T16:49:00.110Z</lastmod>
   </url>
 </urlset>
