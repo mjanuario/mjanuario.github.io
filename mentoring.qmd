@@ -15,7 +15,7 @@ Arhianna is a junior student on Sustainability interested population & community
 ![](images/Arhianna.jpeg){.inset-center width=200px}
 
 # Nathan Vellasques
-Nathan is a senior student on biological sciences in Brazil (Fed. Univ. of Parana - UFPR), focused on the macroevolutionary consequences of allometry in Ammonites (co-supervised with [Prof. Palaoro](https://evomorfo.ufpr.br/)).
+Nathan is a senior undergrad in biological sciences in Brazil (Fed. Univ. of Parana - UFPR), focused on the macroevolutionary consequences of allometry in Ammonites (co-supervised with [Prof. Palaoro](https://evomorfo.ufpr.br/)).
 
 ![](images/Nathan.jpg){.inset-center width=200px}
 
