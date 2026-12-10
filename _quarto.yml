@@ -17,6 +17,8 @@ website:
         href: publications.qmd
       - text: Teaching
         href: teaching.qmd
+      - text: Mentoring
+        href: mentoring.qmd
       - text: CV
         href: cv.qmd
       - text: Blog
